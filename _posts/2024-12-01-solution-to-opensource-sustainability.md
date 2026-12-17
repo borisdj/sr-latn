@@ -7,7 +7,7 @@ classes: wide
 excerpt: "prijedlog za popravljanje OS"
 ---
 
-LANG(jezik): Global(en-us) / [Local](https://infopedia.io/sr-latn/solution-to-opensource-sustainability/) (sr-latn-ba)  
+LANG(jezik): [Global](https://infopedia.io/solution-to-opensource-sustainability/)(en-us) / Local (sr-latn-ba)  
 Skraćeni članak: [medium/cfoss](https://medium.com/@borisdj/cfoss-as-a-solution-to-opensource-sustainability-soss-e890419d70d2){:target="_blank"}  
 
 ![/solution-to-opensource-sustainability](https://raw.githubusercontent.com/borisdj/borisdj.github.io/main/assets/images/solution-to-opensource-sustainability/OS2.jpg)
